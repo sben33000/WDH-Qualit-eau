@@ -50,8 +50,9 @@ pip install -r requirements.txt
 
 ## Suivi du projet
 
-- Backlog, sprints et kanban : Taiga
+- Backlog, sprints et kanban : Taiga et Notion
 - Veille, registre des risques et journal de décisions : Notion
+- Design thinking : Board Miro
 
 ## Avancement
 
