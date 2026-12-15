@@ -1,0 +1,35 @@
+# --- Secrets : ne jamais versionner ---
+.env
+*.key
+credentials/
+*service-account*.json
+*-cle-gcp*.json
+
+# --- Données : trop volumineuses, et reproductibles avec les scripts ---
+data/*
+!data/.gitkeep
+echantillon_*.json
+*.csv
+*.parquet
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- dbt (pour plus tard) ---
+target/
+dbt_packages/
+logs/
+
+# --- Éditeurs et système ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
